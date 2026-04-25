@@ -1,0 +1,11 @@
+export { default as Login } from './Login';
+export { default as Register } from './Register';
+export { default as Dashboard } from './Dashboard';
+export { default as ClientsList } from './ClientsList';
+export { default as ClientDetail } from './ClientDetail';
+export { default as ProjectsList } from './ProjectsList';
+export { default as AddProject } from './AddProject';
+export { default as ProjectDetail } from './ProjectDetail';
+export { default as PaymentsOverview } from './PaymentsOverview';
+export { default as RiskAnalysis } from './RiskAnalysis';
+export { default as Analytics } from './Analytics';

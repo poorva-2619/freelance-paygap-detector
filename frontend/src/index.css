@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-light: #E1F5EE;
+  --color-primary: #1D9E75;
+  --color-primary-dark: #0F6E56;
+  
+  --color-safe-light: #EAF3DE;
+  --color-safe: #639922;
+  --color-safe-dark: #446e12;
+  
+  --color-warning-light: #FAEEDA;
+  --color-warning: #BA7517;
+  --color-warning-dark: #8b5610;
+  
+  --color-danger-light: #FCEBEB;
+  --color-danger: #E24B4A;
+  --color-danger-dark: #a83130;
+}
+
+@layer base {
+  body {
+    @apply text-gray-900 antialiased selection:bg-primary/30 selection:text-primary-dark;
+    font-family: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    
+    background-color: #FAFCFB;
+    background-image: 
+      radial-gradient(at 0% 0%, hsla(160, 69%, 95%, 1) 0px, transparent 50%),
+      radial-gradient(at 100% 0%, hsla(160, 30%, 97%, 1) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, hsla(160, 69%, 95%, 1) 0px, transparent 50%),
+      radial-gradient(at 0% 100%, hsla(160, 30%, 97%, 1) 0px, transparent 50%);
+    background-attachment: fixed;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-xl border border-white shadow-[0_8px_30px_rgb(0,0,0,0.04)];
+  }
+  .glass-card {
+    @apply bg-white/60 backdrop-blur-md border border-white/80 shadow-[0_4px_24px_rgb(0,0,0,0.02)];
+  }
+  .glass-pill {
+    @apply bg-white/50 backdrop-blur-sm border border-white/60 shadow-sm;
+  }
+  .premium-shadow {
+    @apply shadow-[0_15px_40px_rgba(29,158,117,0.08)];
+  }
+}
